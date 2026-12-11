@@ -1,27 +1,27 @@
 [
   {
-    "datetime": 1795180876,
+    "datetime": 1796907437,
     "files": [
       {
-        "filename": "PixelOS_nuwa-17.0-20261120-2155.zip",
-        "os_patch_level": "2026-11-01",
+        "filename": "PixelOS_nuwa-17.0-20261210-2137.zip",
+        "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "2f30dd6522c9c3756036062ec92fb572a98d80ffbc24f3d1c11490edb650fc34",
-        "size": 3579846730,
-        "url": "https://downloads.sourceforge.net/project/aosp-nuwa/PixelOS/PixelOS_nuwa-17.0-20261120-2155.zip"
+        "sha256": "8257e3d8484e1a6c0bee89a29c3c47470f0583205f93b18e8c2b75a1a40308a0",
+        "size": 3579869547,
+        "url": "https://downloads.sourceforge.net/project/aosp-nuwa/PixelOS/PixelOS_nuwa-17.0-20261210-2137.zip"
       }
     ],
     "type": "ci",
     "version": "17.0",
     "incremental": [
       {
-        "filename": "nuwa-incremental-ota-20261117-1209-to-20261120-2155.zip",
-        "os_patch_level": "2026-11-01",
+        "filename": "nuwa-incremental-ota-20261120-2155-to-20261210-2137.zip",
+        "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "221c66e4d2c468870366902dc041000add1f41a370791dd58548bdbca0976932",
-        "size": 15278155,
-        "url": "https://downloads.sourceforge.net/project/aosp-nuwa/PixelOS/nuwa-incremental-ota-20261117-1209-to-20261120-2155.zip",
-        "ota_property_files": "payload_metadata.bin:5785:459170,payload.bin:5785:15268878,payload_properties.txt:15274721:154,apex_info.pb:3107:1664,care_map.pb:4818:920,metadata:69:781,metadata.pb:918:2141                    "
+        "sha256": "9c3b26fda953b7dfb2850db39e53f24dc258b0d37fce89b9c7f4fef16480755d",
+        "size": 55318508,
+        "url": "https://downloads.sourceforge.net/project/aosp-nuwa/PixelOS/nuwa-incremental-ota-20261120-2155-to-20261210-2137.zip",
+        "ota_property_files": "payload_metadata.bin:5785:565170,payload.bin:5785:55309231,payload_properties.txt:55315074:154,apex_info.pb:3107:1664,care_map.pb:4818:920,metadata:69:781,metadata.pb:918:2141                    "
       }
     ]
   }
